@@ -5,7 +5,7 @@ Modern theme for the Unreal editor
 
 # Theme Screens
 
-**WARNING:** All the screenshots has been taken with [**Electronic Nodes**](https://www.unrealengine.com/marketplace/en-US/slug/electronic-nodes) enable. **Darker Nodes** does not modify the way wires are display in blueprint.
+**WARNING:** All the screenshots has been taken with [**Electronic Nodes**](https://www.unrealengine.com/marketplace/en-US/slug/electronic-nodes) enabled. **Darker Nodes** does not modify the way wires are display in blueprint.
 
 ## Main window
 ![image](https://user-images.githubusercontent.com/4563971/101946445-440f2d80-3bef-11eb-9e3b-bf0e79bb0c3e.png)
