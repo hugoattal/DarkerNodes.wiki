@@ -1,6 +1,6 @@
 Darker Nodes allow you to customize the Unreal Editor and give it a more modern look.
 
-**WARNING:** All the screenshots has been taken with [**Electronic Nodes**](https://www.unrealengine.com/marketplace/en-US/slug/electronic-nodes) enabled. **Darker Nodes** does not modify the way wires are display in blueprint.
+**WARNING:** All the screenshots has been taken with [**Electronic Nodes**](https://www.unrealengine.com/marketplace/en-US/slug/electronic-nodes) enabled. **Darker Nodes** does not modify the way wires are displayed in blueprint.
 
 Unreal Editor default theme | Darker Nodes theme
 --------- | ------------
