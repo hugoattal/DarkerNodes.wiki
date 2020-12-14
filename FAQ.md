@@ -1,5 +1,11 @@
 # Frequently Asked Questions of Darker Nodes plugin
 
+## How to activate the plugin?
+
+If you're still with the old theme, you might need to activate the plugin `Edit`/`Plugins`/.
+
+Find "Darker Nodes" (you can search it in the top right corner) and enable it. You'll need a restart.
+
 ## How can I change the theme?
 
 You can change all the settings in `Edit`/`Editor Preferences`/`Plugins`/`Darker Nodes Plugin`.
