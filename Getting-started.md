@@ -7,6 +7,7 @@ Unreal Editor default theme | Darker Nodes theme
 > **WARNING:** All the screenshots has been taken with [**Electronic Nodes**](https://www.unrealengine.com/marketplace/en-US/slug/electronic-nodes) enabled. **Darker Nodes** does not modify the way wires are displayed in blueprint.
 
 > **WARNING:** Note that every modification will require a restart of the engine. A small window should appear at the bottom right for you to do so quickly.
+>
 > ![image](https://user-images.githubusercontent.com/4563971/101954270-12509380-3bfc-11eb-80c2-a88c6139a858.png)
 
 # Accessing the settings
