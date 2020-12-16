@@ -12,8 +12,37 @@ You can change all the settings in `Edit`/`Editor Preferences`/`Plugins`/`Darker
 
 You'll need to restart your editor after for the changes to take effect. (The primary color change might need two restarts)
 
+## The Unreal editor menus are flickering
+
+One of those solution should work:
+- `Editor Preferences`/`General`/`Appearance`/`User Interface`
+  - Uncheck (if not already) "Enable Window Animations"
+- `Windows Control Panel`/`All Control Panel Items`/`System`/`Advanced system settings`/`Advanced`/`Performance`
+  - Uncheck (if not already) "Enable desktop composition"
+- `Go to Editor Preferences`/`General`/`Appearance`/`User Interface`
+  - Uncheck (if not already) "Enable High DPI Support"
+
+If the top bar goes white, an editor restart should fix it.
+
 ## How to go back to default?
 
 - First, go in the settings in `Edit`/`Editor Preferences`/`Plugins`/`Darker Nodes Plugin`.
 - Then, uncheck "Master Activation". Then click on the "Reload default" checkbox (if it doesn't check, it's normal).
 - Restart the editor.
+
+## How to go back to default if I can't access the plugin?
+
+- First, go in the settings in `Edit`/`Editor Preferences`/`General`/`Appearance`.
+- Replace those colors:
+
+Name | Hex sRGB
+----- | -----
+Colors/Selection Color | DEA309FF
+Colors/Pressed Selection Color | DA8209FF
+Colors/Inactive Selection Color | 898989FF
+Colors/Editor Windows Background Color | FFFFFFFF
+Graphs/Grid Regular Color | 343434FF
+Graphs/Grid Ruler Color | 161616FF
+Graphs/Grid Center Color | 000000FF
+
+- Reset the images to None in "Colors/Editor Windows Background Color" and "Colors/Editor Windows Background Override"
