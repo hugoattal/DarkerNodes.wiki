@@ -6,6 +6,12 @@ If you're still with the old theme, you might need to activate the plugin `Edit`
 
 Find "Darker Nodes" (you can search it in the top right corner) and enable it. You'll need a restart.
 
+## How can I make Darker Nodes to be applied on every project?
+
+Find the plugin installation folder, it should be something like: `D:\Program Files\Epic Games\UE_4.26\Engine\Plugins\Marketplace\DarkerNodes`.
+
+Open the `DarkerNodes.uplugin` file with a text editor and add `"EnabledByDefault": true,` bellow the `"Installed": true,` line.
+
 ## How can I change the theme?
 
 You can change all the settings in `Edit`/`Editor Preferences`/`Plugins`/`Darker Nodes Plugin`.
