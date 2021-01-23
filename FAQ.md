@@ -30,6 +30,19 @@ One of those solution should work:
 
 If the top bar goes white, an editor restart should fix it.
 
+## Some elements are invisible / Search box are glitchy or unreadable
+
+This can rarely happen on old projects when you upgrade Darker Nodes.
+- Go to  `Edit`/`Editor Preferences`/`Plugins`/`Darker Nodes Plugin`
+- Click `Fix Missing Elements` (if the checkbox stay unchecked, it's normal)
+
+## I get an error when packaging my project
+
+`Error: LoadConfig (/Script/DarkerNodes.Default__DarkerNodesSettings): import failed for ...`
+This means you changed a setting of Darker Nodes and an update removed/renamed that setting.
+- Go to  `Edit`/`Editor Preferences`/`Plugins`/`Darker Nodes Plugin`
+- Change any setting (and change it back): this will trigger a config save and solve the problem
+
 ## How to go back to default?
 
 - First, go in the settings in `Edit`/`Editor Preferences`/`Plugins`/`Darker Nodes Plugin`.
