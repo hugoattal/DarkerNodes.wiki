@@ -45,8 +45,9 @@ This means you changed a setting of Darker Nodes and an update removed/renamed t
 
 ## Where to find my saved configuration of DarkerNodes?
 
-You can find it in the file located at `[Project]\Saved\Config\Windows\EditorPerProjectUserSettings.ini`
-The configuration should be under the line `[/Script/DarkerNodes.DarkerNodesSettings]`
+You can find it in the file located at `[Project]\Saved\Config\Windows\EditorPerProjectUserSettings.ini`.
+
+The configuration should be under the line `[/Script/DarkerNodes.DarkerNodesSettings]`.
 
 ## How to go back to default?
 
