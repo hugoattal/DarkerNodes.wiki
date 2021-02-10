@@ -30,7 +30,7 @@ One of those solution should work:
 
 If the top bar goes white, an editor restart should fix it.
 
-## Some elements are invisible / Search box are glitchy or unreadable
+## Some elements are invisible / Search box are glitchy or unreadable / I'm having a visual bug
 
 This can rarely happen on old projects when you upgrade Darker Nodes.
 - Go to  `Edit`/`Editor Preferences`/`Plugins`/`Darker Nodes Plugin`
