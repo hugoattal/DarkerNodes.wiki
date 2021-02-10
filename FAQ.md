@@ -43,6 +43,10 @@ This means you changed a setting of Darker Nodes and an update removed/renamed t
 - Go to  `Edit`/`Editor Preferences`/`Plugins`/`Darker Nodes Plugin`
 - Change any setting (and change it back): this will trigger a config save and solve the problem
 
+`Shader compiler errors compiling...` or `LowLevelFatalError: Failed to find shader map for default material...`
+This means you probably have your `r.ShaderDevelopmentMode` set to 1.
+Disable it and you should be good to go.
+
 ## Where to find my saved configuration of DarkerNodes?
 
 You can find it in the file located at `[Project]\Saved\Config\Windows\EditorPerProjectUserSettings.ini`.
